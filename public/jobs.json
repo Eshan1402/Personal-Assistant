@@ -1,6 +1,6 @@
 [
   {
-    "title": "Weave (YC W25) is hiring ML, AI, product, & des...",
+    "title": "Autostep (YC P26) Is Hiring – AI/Software Engin...",
     "company": "Y Combinator Startup",
     "time": "Today",
     "tags": [
@@ -11,6 +11,23 @@
     ],
     "source": "HN",
     "matchScore": 1
+  },
+  {
+    "title": "Sezzle: Data Engineer II, Credit Reporting",
+    "company": "Tech Company",
+    "time": "Just now",
+    "tags": [
+      {
+        "label": "Remote",
+        "type": "orange"
+      },
+      {
+        "label": "Full-time",
+        "type": "green"
+      }
+    ],
+    "source": "WeWorkRemotely",
+    "matchScore": 0
   },
   {
     "title": "Sezzle: Senior Data Engineer, Credit Reporting",
@@ -65,23 +82,6 @@
   },
   {
     "title": "ProArch: Data Platform Architect",
-    "company": "Tech Company",
-    "time": "Just now",
-    "tags": [
-      {
-        "label": "Remote",
-        "type": "orange"
-      },
-      {
-        "label": "Full-time",
-        "type": "green"
-      }
-    ],
-    "source": "WeWorkRemotely",
-    "matchScore": 0
-  },
-  {
-    "title": "ProArch: Business System Analyst",
     "company": "Tech Company",
     "time": "Just now",
     "tags": [
