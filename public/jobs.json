@@ -1,19 +1,40 @@
 [
   {
-    "title": "Autostep (YC P26) Is Hiring – AI/Software Engin...",
-    "company": "Y Combinator Startup",
-    "time": "Today",
+    "title": "Crazy Maple Studio: AI-Assisted Story Writer (1099 Contract)",
+    "company": "Tech Company",
+    "time": "Just now",
     "tags": [
       {
-        "label": "Startup",
+        "label": "Remote",
         "type": "orange"
+      },
+      {
+        "label": "Full-time",
+        "type": "green"
       }
     ],
-    "source": "HN",
+    "source": "WeWorkRemotely",
     "matchScore": 1
   },
   {
-    "title": "Sezzle: Data Engineer II, Credit Reporting",
+    "title": "V4C.ai: Databricks QA Engineer",
+    "company": "Tech Company",
+    "time": "Just now",
+    "tags": [
+      {
+        "label": "Remote",
+        "type": "orange"
+      },
+      {
+        "label": "Full-time",
+        "type": "green"
+      }
+    ],
+    "source": "WeWorkRemotely",
+    "matchScore": 1
+  },
+  {
+    "title": "WeVote: Newsletter Team Co-Lead",
     "company": "Tech Company",
     "time": "Just now",
     "tags": [
@@ -30,7 +51,7 @@
     "matchScore": 0
   },
   {
-    "title": "Sezzle: Senior Data Engineer, Credit Reporting",
+    "title": "WeVote: Financial Controller 1",
     "company": "Tech Company",
     "time": "Just now",
     "tags": [
@@ -47,7 +68,7 @@
     "matchScore": 0
   },
   {
-    "title": "University of the People: Adjunct Instructor - Multiple Disciplines",
+    "title": "RHONDOS Inc: Director, Solutions Engineering",
     "company": "Tech Company",
     "time": "Just now",
     "tags": [
@@ -61,66 +82,6 @@
       }
     ],
     "source": "WeWorkRemotely",
-    "matchScore": 0
-  },
-  {
-    "title": "Changing Lives Productions LLC: Assistant Editor",
-    "company": "Tech Company",
-    "time": "Just now",
-    "tags": [
-      {
-        "label": "Remote",
-        "type": "orange"
-      },
-      {
-        "label": "Full-time",
-        "type": "green"
-      }
-    ],
-    "source": "WeWorkRemotely",
-    "matchScore": 0
-  },
-  {
-    "title": "ProArch: Data Platform Architect",
-    "company": "Tech Company",
-    "time": "Just now",
-    "tags": [
-      {
-        "label": "Remote",
-        "type": "orange"
-      },
-      {
-        "label": "Full-time",
-        "type": "green"
-      }
-    ],
-    "source": "WeWorkRemotely",
-    "matchScore": 0
-  },
-  {
-    "title": "Head of Software Engineering – NOX Metals",
-    "company": "Y Combinator Startup",
-    "time": "Today",
-    "tags": [
-      {
-        "label": "Startup",
-        "type": "orange"
-      }
-    ],
-    "source": "HN",
-    "matchScore": 0
-  },
-  {
-    "title": "Hazel (YC W24) Is Hiring a Product Designer",
-    "company": "Y Combinator Startup",
-    "time": "Today",
-    "tags": [
-      {
-        "label": "Startup",
-        "type": "orange"
-      }
-    ],
-    "source": "HN",
     "matchScore": 0
   }
 ]
