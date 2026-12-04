@@ -34,6 +34,19 @@
     "matchScore": 1
   },
   {
+    "title": "Autostep (YC P26) Is Hiring – AI/Software Engin...",
+    "company": "Y Combinator Startup",
+    "time": "Today",
+    "tags": [
+      {
+        "label": "Startup",
+        "type": "orange"
+      }
+    ],
+    "source": "HN",
+    "matchScore": 1
+  },
+  {
     "title": "WeVote: Newsletter Team Co-Lead",
     "company": "Tech Company",
     "time": "Just now",
@@ -82,6 +95,32 @@
       }
     ],
     "source": "WeWorkRemotely",
+    "matchScore": 0
+  },
+  {
+    "title": "Jiga (YC W21) Is Hiring Staff Product Manager t...",
+    "company": "Y Combinator Startup",
+    "time": "Today",
+    "tags": [
+      {
+        "label": "Startup",
+        "type": "orange"
+      }
+    ],
+    "source": "HN",
+    "matchScore": 0
+  },
+  {
+    "title": "Head of Software Engineering – NOX Metals",
+    "company": "Y Combinator Startup",
+    "time": "Today",
+    "tags": [
+      {
+        "label": "Startup",
+        "type": "orange"
+      }
+    ],
+    "source": "HN",
     "matchScore": 0
   }
 ]
