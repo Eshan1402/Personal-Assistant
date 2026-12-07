@@ -51,17 +51,21 @@
     "matchScore": 1
   },
   {
-    "title": "Autostep (YC P26) Is Hiring – AI/Software Engin...",
-    "company": "Y Combinator Startup",
-    "time": "Today",
+    "title": "Lightbox Animation: Render Wrangler",
+    "company": "Tech Company",
+    "time": "Just now",
     "tags": [
       {
-        "label": "Startup",
+        "label": "Remote",
         "type": "orange"
+      },
+      {
+        "label": "Full-time",
+        "type": "green"
       }
     ],
-    "source": "HN",
-    "matchScore": 1
+    "source": "WeWorkRemotely",
+    "matchScore": 0
   },
   {
     "title": "WeVote: Director of Content Strategy",
@@ -81,20 +85,16 @@
     "matchScore": 0
   },
   {
-    "title": "Sanctuary Computer: Head of Technology",
-    "company": "Tech Company",
-    "time": "Just now",
+    "title": "Converge (YC S23) is hiring a product engineer ...",
+    "company": "Y Combinator Startup",
+    "time": "Today",
     "tags": [
       {
-        "label": "Remote",
+        "label": "Startup",
         "type": "orange"
-      },
-      {
-        "label": "Full-time",
-        "type": "green"
       }
     ],
-    "source": "WeWorkRemotely",
+    "source": "HN",
     "matchScore": 0
   },
   {
