@@ -17,40 +17,6 @@
     "matchScore": 1
   },
   {
-    "title": "Airbnb: Engineering Manager, Marketing Technology",
-    "company": "Tech Company",
-    "time": "Just now",
-    "tags": [
-      {
-        "label": "Remote",
-        "type": "orange"
-      },
-      {
-        "label": "Full-time",
-        "type": "green"
-      }
-    ],
-    "source": "WeWorkRemotely",
-    "matchScore": 1
-  },
-  {
-    "title": "Airbnb: Engineering Manager, External Search & AI Optimization",
-    "company": "Tech Company",
-    "time": "Just now",
-    "tags": [
-      {
-        "label": "Remote",
-        "type": "orange"
-      },
-      {
-        "label": "Full-time",
-        "type": "green"
-      }
-    ],
-    "source": "WeWorkRemotely",
-    "matchScore": 1
-  },
-  {
     "title": "Zeit AI (YC S24) is hiring a product engineer (...",
     "company": "Y Combinator Startup",
     "time": "Today",
@@ -81,7 +47,41 @@
     "matchScore": 0
   },
   {
-    "title": "Intelligent Technical Solutions: Network Administrator (Remote)",
+    "title": "CircleCI: Senior Software Engineer, Query",
+    "company": "Tech Company",
+    "time": "Just now",
+    "tags": [
+      {
+        "label": "Remote",
+        "type": "orange"
+      },
+      {
+        "label": "Full-time",
+        "type": "green"
+      }
+    ],
+    "source": "WeWorkRemotely",
+    "matchScore": 0
+  },
+  {
+    "title": "Checkr: Solutions Architect",
+    "company": "Tech Company",
+    "time": "Just now",
+    "tags": [
+      {
+        "label": "Remote",
+        "type": "orange"
+      },
+      {
+        "label": "Full-time",
+        "type": "green"
+      }
+    ],
+    "source": "WeWorkRemotely",
+    "matchScore": 0
+  },
+  {
+    "title": "Legion: Principal Software Engineer, DevOps",
     "company": "Tech Company",
     "time": "Just now",
     "tags": [
