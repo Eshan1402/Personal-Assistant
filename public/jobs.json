@@ -34,24 +34,7 @@
     "matchScore": 1
   },
   {
-    "title": "Armada: Field CTO, AI Factory",
-    "company": "Tech Company",
-    "time": "Just now",
-    "tags": [
-      {
-        "label": "Remote",
-        "type": "orange"
-      },
-      {
-        "label": "Full-time",
-        "type": "green"
-      }
-    ],
-    "source": "WeWorkRemotely",
-    "matchScore": 1
-  },
-  {
-    "title": "Bild AI (YC W25) Is a Founding Product Engineer",
+    "title": "Bild AI (YC W25) Is Hiring Founding Product Eng...",
     "company": "Y Combinator Startup",
     "time": "Today",
     "tags": [
@@ -81,7 +64,24 @@
     "matchScore": 0
   },
   {
-    "title": "ChargePoint: PLM Analyst",
+    "title": "Go1 Australia: Finance Systems Engineer",
+    "company": "Tech Company",
+    "time": "Just now",
+    "tags": [
+      {
+        "label": "Remote",
+        "type": "orange"
+      },
+      {
+        "label": "Full-time",
+        "type": "green"
+      }
+    ],
+    "source": "WeWorkRemotely",
+    "matchScore": 0
+  },
+  {
+    "title": "Mozilla: Staff Software Engineer, OS Integration",
     "company": "Tech Company",
     "time": "Just now",
     "tags": [
