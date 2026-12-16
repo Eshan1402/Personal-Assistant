@@ -47,6 +47,23 @@
     "matchScore": 1
   },
   {
+    "title": "Fin: Director, Solutions Engineering",
+    "company": "Tech Company",
+    "time": "Just now",
+    "tags": [
+      {
+        "label": "Remote",
+        "type": "orange"
+      },
+      {
+        "label": "Full-time",
+        "type": "green"
+      }
+    ],
+    "source": "WeWorkRemotely",
+    "matchScore": 0
+  },
+  {
     "title": "Lithic: Senior Software Engineer, Issuing",
     "company": "Tech Company",
     "time": "Just now",
@@ -81,24 +98,7 @@
     "matchScore": 0
   },
   {
-    "title": "Go1 Australia: Finance Systems Engineer",
-    "company": "Tech Company",
-    "time": "Just now",
-    "tags": [
-      {
-        "label": "Remote",
-        "type": "orange"
-      },
-      {
-        "label": "Full-time",
-        "type": "green"
-      }
-    ],
-    "source": "WeWorkRemotely",
-    "matchScore": 0
-  },
-  {
-    "title": "TrueVault (YC W14) Is Hiring an AE and a Custom...",
+    "title": "Statular (YC S23) Is Hiring a Founding Engineer",
     "company": "Y Combinator Startup",
     "time": "Today",
     "tags": [
@@ -111,7 +111,7 @@
     "matchScore": 0
   },
   {
-    "title": "Multifactor (YC F25) is hiring an agent infrast...",
+    "title": "TrueVault (YC W14) Is Hiring an AE and a Custom...",
     "company": "Y Combinator Startup",
     "time": "Today",
     "tags": [
