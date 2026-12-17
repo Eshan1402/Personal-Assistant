@@ -1,5 +1,22 @@
 [
   {
+    "title": "Airbnb: Machine Learning Engineer, Assistance Engineering",
+    "company": "Tech Company",
+    "time": "Just now",
+    "tags": [
+      {
+        "label": "Remote",
+        "type": "orange"
+      },
+      {
+        "label": "Full-time",
+        "type": "green"
+      }
+    ],
+    "source": "WeWorkRemotely",
+    "matchScore": 2
+  },
+  {
     "title": "Lemon.io: Senior React Full-stack Developer",
     "company": "Tech Company",
     "time": "Just now",
@@ -34,7 +51,7 @@
     "matchScore": 1
   },
   {
-    "title": "Bild AI (YC W25) Is Hiring Founding Product Eng...",
+    "title": "Sprites (YC W22) is hiring an AI harness engine...",
     "company": "Y Combinator Startup",
     "time": "Today",
     "tags": [
@@ -45,6 +62,23 @@
     ],
     "source": "HN",
     "matchScore": 1
+  },
+  {
+    "title": "CircleCI: Staff Software Engineer, Delivery Engineering",
+    "company": "Tech Company",
+    "time": "Just now",
+    "tags": [
+      {
+        "label": "Remote",
+        "type": "orange"
+      },
+      {
+        "label": "Full-time",
+        "type": "green"
+      }
+    ],
+    "source": "WeWorkRemotely",
+    "matchScore": 0
   },
   {
     "title": "Fin: Director, Solutions Engineering",
@@ -64,41 +98,7 @@
     "matchScore": 0
   },
   {
-    "title": "Lithic: Senior Software Engineer, Issuing",
-    "company": "Tech Company",
-    "time": "Just now",
-    "tags": [
-      {
-        "label": "Remote",
-        "type": "orange"
-      },
-      {
-        "label": "Full-time",
-        "type": "green"
-      }
-    ],
-    "source": "WeWorkRemotely",
-    "matchScore": 0
-  },
-  {
-    "title": "Backblaze External Website: Solutions Engineer",
-    "company": "Tech Company",
-    "time": "Just now",
-    "tags": [
-      {
-        "label": "Remote",
-        "type": "orange"
-      },
-      {
-        "label": "Full-time",
-        "type": "green"
-      }
-    ],
-    "source": "WeWorkRemotely",
-    "matchScore": 0
-  },
-  {
-    "title": "Statular (YC S23) Is Hiring a Founding Engineer",
+    "title": "Tasklet (YC P26) Is Hiring for Customer Success...",
     "company": "Y Combinator Startup",
     "time": "Today",
     "tags": [
@@ -111,7 +111,7 @@
     "matchScore": 0
   },
   {
-    "title": "TrueVault (YC W14) Is Hiring an AE and a Custom...",
+    "title": "Statular (YC S23) Is Hiring a Founding Engineer",
     "company": "Y Combinator Startup",
     "time": "Today",
     "tags": [
