@@ -1,5 +1,39 @@
 [
   {
+    "title": "Airbnb: Senior Data Scientist, People Analytics & Research",
+    "company": "Tech Company",
+    "time": "Just now",
+    "tags": [
+      {
+        "label": "Remote",
+        "type": "orange"
+      },
+      {
+        "label": "Full-time",
+        "type": "green"
+      }
+    ],
+    "source": "WeWorkRemotely",
+    "matchScore": 1
+  },
+  {
+    "title": "Tebra: Staff Software Engineer, AI Engineering",
+    "company": "Tech Company",
+    "time": "Just now",
+    "tags": [
+      {
+        "label": "Remote",
+        "type": "orange"
+      },
+      {
+        "label": "Full-time",
+        "type": "green"
+      }
+    ],
+    "source": "WeWorkRemotely",
+    "matchScore": 1
+  },
+  {
     "title": "Sprites (YC W22) is hiring an AI harness engine...",
     "company": "Y Combinator Startup",
     "time": "Today",
@@ -13,7 +47,7 @@
     "matchScore": 1
   },
   {
-    "title": "Freestar: Engineering Manager (Player-Coach)",
+    "title": "Cockroach Labs: Member of Technical Staff (Storage)",
     "company": "Tech Company",
     "time": "Just now",
     "tags": [
@@ -30,7 +64,7 @@
     "matchScore": 0
   },
   {
-    "title": "Backblaze External Website: Manager, Solutions Engineer",
+    "title": "Elation Health: Principal, Key Accounts",
     "company": "Tech Company",
     "time": "Just now",
     "tags": [
@@ -47,41 +81,7 @@
     "matchScore": 0
   },
   {
-    "title": "Oportun: Senior Data Scientist, Model Risk Management (R14365)",
-    "company": "Tech Company",
-    "time": "Just now",
-    "tags": [
-      {
-        "label": "Remote",
-        "type": "orange"
-      },
-      {
-        "label": "Full-time",
-        "type": "green"
-      }
-    ],
-    "source": "WeWorkRemotely",
-    "matchScore": 0
-  },
-  {
-    "title": "Oportun: Senior Data Scientist (R14369)",
-    "company": "Tech Company",
-    "time": "Just now",
-    "tags": [
-      {
-        "label": "Remote",
-        "type": "orange"
-      },
-      {
-        "label": "Full-time",
-        "type": "green"
-      }
-    ],
-    "source": "WeWorkRemotely",
-    "matchScore": 0
-  },
-  {
-    "title": "Bitwarden: Senior Software Engineer, Self-Host Orchestration",
+    "title": "Bybit: Country Manager",
     "company": "Tech Company",
     "time": "Just now",
     "tags": [
