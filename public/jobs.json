@@ -1,5 +1,22 @@
 [
   {
+    "title": "Celonis: Applied AI Value Consultant",
+    "company": "Tech Company",
+    "time": "Just now",
+    "tags": [
+      {
+        "label": "Remote",
+        "type": "orange"
+      },
+      {
+        "label": "Full-time",
+        "type": "green"
+      }
+    ],
+    "source": "WeWorkRemotely",
+    "matchScore": 1
+  },
+  {
     "title": "Sprites (YC W22) is hiring an AI harness engine...",
     "company": "Y Combinator Startup",
     "time": "Today",
@@ -13,7 +30,7 @@
     "matchScore": 1
   },
   {
-    "title": "BeyondTrust: Principal Software Security Architect",
+    "title": "Oddball: Senior Integration Engineer",
     "company": "Tech Company",
     "time": "Just now",
     "tags": [
@@ -30,7 +47,7 @@
     "matchScore": 0
   },
   {
-    "title": "Oscar Health: Senior Manager, Network Medical Economics",
+    "title": "Oddball: Integration Engineer",
     "company": "Tech Company",
     "time": "Just now",
     "tags": [
@@ -47,7 +64,7 @@
     "matchScore": 0
   },
   {
-    "title": "Salesloft: Senior Commercial Account Manager",
+    "title": "Coinbase: Communications Generalist",
     "company": "Tech Company",
     "time": "Just now",
     "tags": [
@@ -64,24 +81,7 @@
     "matchScore": 0
   },
   {
-    "title": "Wrike: Senior Product Builder - Talent Pool",
-    "company": "Tech Company",
-    "time": "Just now",
-    "tags": [
-      {
-        "label": "Remote",
-        "type": "orange"
-      },
-      {
-        "label": "Full-time",
-        "type": "green"
-      }
-    ],
-    "source": "WeWorkRemotely",
-    "matchScore": 0
-  },
-  {
-    "title": "Ritual: Growth Engineer",
+    "title": "OKX: Associate General Counsel",
     "company": "Tech Company",
     "time": "Just now",
     "tags": [
