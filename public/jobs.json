@@ -1,22 +1,5 @@
 [
   {
-    "title": "Celonis: Applied AI Value Consultant",
-    "company": "Tech Company",
-    "time": "Just now",
-    "tags": [
-      {
-        "label": "Remote",
-        "type": "orange"
-      },
-      {
-        "label": "Full-time",
-        "type": "green"
-      }
-    ],
-    "source": "WeWorkRemotely",
-    "matchScore": 1
-  },
-  {
     "title": "Sprites (YC W22) is hiring an AI harness engine...",
     "company": "Y Combinator Startup",
     "time": "Today",
@@ -30,7 +13,7 @@
     "matchScore": 1
   },
   {
-    "title": "Oddball: Senior Integration Engineer",
+    "title": "Doximity: Senior Software Engineer, Data Platform",
     "company": "Tech Company",
     "time": "Just now",
     "tags": [
@@ -47,7 +30,7 @@
     "matchScore": 0
   },
   {
-    "title": "Oddball: Integration Engineer",
+    "title": "Smartsheet: Sr. Software Engineer I (Remote Eligible)",
     "company": "Tech Company",
     "time": "Just now",
     "tags": [
@@ -64,7 +47,7 @@
     "matchScore": 0
   },
   {
-    "title": "Coinbase: Communications Generalist",
+    "title": "Ritual: Smart Contract Engineer",
     "company": "Tech Company",
     "time": "Just now",
     "tags": [
@@ -81,7 +64,24 @@
     "matchScore": 0
   },
   {
-    "title": "OKX: Associate General Counsel",
+    "title": "Reddit: Engineering Manager, Ads Product Catalogs",
+    "company": "Tech Company",
+    "time": "Just now",
+    "tags": [
+      {
+        "label": "Remote",
+        "type": "orange"
+      },
+      {
+        "label": "Full-time",
+        "type": "green"
+      }
+    ],
+    "source": "WeWorkRemotely",
+    "matchScore": 0
+  },
+  {
+    "title": "OKX: Compliance Analyst / Senior Compliance Analyst (Special Investigations)",
     "company": "Tech Company",
     "time": "Just now",
     "tags": [
