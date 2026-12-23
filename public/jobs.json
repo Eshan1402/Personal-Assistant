@@ -17,6 +17,23 @@
     "matchScore": 2
   },
   {
+    "title": "Airbnb: Senior Staff Machine Learning Engineer, Post Training",
+    "company": "Tech Company",
+    "time": "Just now",
+    "tags": [
+      {
+        "label": "Remote",
+        "type": "orange"
+      },
+      {
+        "label": "Full-time",
+        "type": "green"
+      }
+    ],
+    "source": "WeWorkRemotely",
+    "matchScore": 2
+  },
+  {
     "title": "Sprites (YC W22) is hiring an AI harness engine...",
     "company": "Y Combinator Startup",
     "time": "Today",
@@ -47,7 +64,7 @@
     "matchScore": 0
   },
   {
-    "title": "OKX: Head of Compliance & MLRO - Nigeria",
+    "title": "Datadog: Senior Sales Engineer - FED",
     "company": "Tech Company",
     "time": "Just now",
     "tags": [
@@ -64,24 +81,7 @@
     "matchScore": 0
   },
   {
-    "title": "Mercury: Litigation Paralegal",
-    "company": "Tech Company",
-    "time": "Just now",
-    "tags": [
-      {
-        "label": "Remote",
-        "type": "orange"
-      },
-      {
-        "label": "Full-time",
-        "type": "green"
-      }
-    ],
-    "source": "WeWorkRemotely",
-    "matchScore": 0
-  },
-  {
-    "title": "Ritual: Validator Engineer",
+    "title": "Doximity: Sr. Statistician, Client Intelligence",
     "company": "Tech Company",
     "time": "Just now",
     "tags": [
