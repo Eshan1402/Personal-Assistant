@@ -17,23 +17,6 @@
     "matchScore": 2
   },
   {
-    "title": "Datadog: Senior Sales Engineer - AI Accounts",
-    "company": "Tech Company",
-    "time": "Just now",
-    "tags": [
-      {
-        "label": "Remote",
-        "type": "orange"
-      },
-      {
-        "label": "Full-time",
-        "type": "green"
-      }
-    ],
-    "source": "WeWorkRemotely",
-    "matchScore": 1
-  },
-  {
     "title": "Sprites (YC W22) is hiring an AI harness engine...",
     "company": "Y Combinator Startup",
     "time": "Today",
@@ -64,7 +47,7 @@
     "matchScore": 0
   },
   {
-    "title": "Ritual: Software Engineer Intern",
+    "title": "OKX: Head of Compliance & MLRO - Nigeria",
     "company": "Tech Company",
     "time": "Just now",
     "tags": [
@@ -81,7 +64,24 @@
     "matchScore": 0
   },
   {
-    "title": "Twilio: DevOps Engineer (Observability)",
+    "title": "Mercury: Litigation Paralegal",
+    "company": "Tech Company",
+    "time": "Just now",
+    "tags": [
+      {
+        "label": "Remote",
+        "type": "orange"
+      },
+      {
+        "label": "Full-time",
+        "type": "green"
+      }
+    ],
+    "source": "WeWorkRemotely",
+    "matchScore": 0
+  },
+  {
+    "title": "Ritual: Validator Engineer",
     "company": "Tech Company",
     "time": "Just now",
     "tags": [
