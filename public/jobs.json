@@ -1,6 +1,6 @@
 [
   {
-    "title": "Smartsheet: Software Engineer II, AI Experience (Remote Eligible)",
+    "title": "Airbnb: Staff Software Engineer, Cloud Infrastructure",
     "company": "Tech Company",
     "time": "Just now",
     "tags": [
@@ -17,7 +17,41 @@
     "matchScore": 1
   },
   {
-    "title": "Oportun: Staff Technical Program Manager (R14286)",
+    "title": "Airbnb: Staff Data Scientist - Martech Platform (ML/Algos)",
+    "company": "Tech Company",
+    "time": "Just now",
+    "tags": [
+      {
+        "label": "Remote",
+        "type": "orange"
+      },
+      {
+        "label": "Full-time",
+        "type": "green"
+      }
+    ],
+    "source": "WeWorkRemotely",
+    "matchScore": 1
+  },
+  {
+    "title": "Twilio: Machine Learning Engineer (L3)",
+    "company": "Tech Company",
+    "time": "Just now",
+    "tags": [
+      {
+        "label": "Remote",
+        "type": "orange"
+      },
+      {
+        "label": "Full-time",
+        "type": "green"
+      }
+    ],
+    "source": "WeWorkRemotely",
+    "matchScore": 1
+  },
+  {
+    "title": "Storetasker: Senior Shopify Developer (Remote + Flexible)",
     "company": "Tech Company",
     "time": "Just now",
     "tags": [
@@ -34,41 +68,7 @@
     "matchScore": 0
   },
   {
-    "title": "Pinterest: Software Engineer II, EPD Ads",
-    "company": "Tech Company",
-    "time": "Just now",
-    "tags": [
-      {
-        "label": "Remote",
-        "type": "orange"
-      },
-      {
-        "label": "Full-time",
-        "type": "green"
-      }
-    ],
-    "source": "WeWorkRemotely",
-    "matchScore": 0
-  },
-  {
-    "title": "Celonis: Senior Value Engineer - Public Sector",
-    "company": "Tech Company",
-    "time": "Just now",
-    "tags": [
-      {
-        "label": "Remote",
-        "type": "orange"
-      },
-      {
-        "label": "Full-time",
-        "type": "green"
-      }
-    ],
-    "source": "WeWorkRemotely",
-    "matchScore": 0
-  },
-  {
-    "title": "OKX: MLRO, Indonesia",
+    "title": "Databricks: Solutions Architect - Banking and Capital Markets (FINS)",
     "company": "Tech Company",
     "time": "Just now",
     "tags": [
