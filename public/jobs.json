@@ -1,40 +1,6 @@
 [
   {
-    "title": "Clover Health: Senior Software Developer, Agentic AI - Canada",
-    "company": "Tech Company",
-    "time": "Just now",
-    "tags": [
-      {
-        "label": "Remote",
-        "type": "orange"
-      },
-      {
-        "label": "Full-time",
-        "type": "green"
-      }
-    ],
-    "source": "WeWorkRemotely",
-    "matchScore": 1
-  },
-  {
-    "title": "Maven Clinic: Staff Software Engineer, AI/ML",
-    "company": "Tech Company",
-    "time": "Just now",
-    "tags": [
-      {
-        "label": "Remote",
-        "type": "orange"
-      },
-      {
-        "label": "Full-time",
-        "type": "green"
-      }
-    ],
-    "source": "WeWorkRemotely",
-    "matchScore": 1
-  },
-  {
-    "title": "LiveKit: Staff Developer Advocate – Content",
+    "title": "Maven Clinic: Staff Software Engineer, Identity Platform",
     "company": "Tech Company",
     "time": "Just now",
     "tags": [
@@ -51,7 +17,7 @@
     "matchScore": 0
   },
   {
-    "title": "BeyondTrust: Staff Software Development Engineer - Windows Endpoint",
+    "title": "Maven Clinic: Staff Software Engineer, Backend Engineering",
     "company": "Tech Company",
     "time": "Just now",
     "tags": [
@@ -68,7 +34,41 @@
     "matchScore": 0
   },
   {
-    "title": "Clover Health: Senior Software Developer - Canada",
+    "title": "Reddit: Engineering Manager, Brand Safety & Verification",
+    "company": "Tech Company",
+    "time": "Just now",
+    "tags": [
+      {
+        "label": "Remote",
+        "type": "orange"
+      },
+      {
+        "label": "Full-time",
+        "type": "green"
+      }
+    ],
+    "source": "WeWorkRemotely",
+    "matchScore": 0
+  },
+  {
+    "title": "OKX: General Manager, Southeast Asia",
+    "company": "Tech Company",
+    "time": "Just now",
+    "tags": [
+      {
+        "label": "Remote",
+        "type": "orange"
+      },
+      {
+        "label": "Full-time",
+        "type": "green"
+      }
+    ],
+    "source": "WeWorkRemotely",
+    "matchScore": 0
+  },
+  {
+    "title": "Clover Health: Senior Software Engineer",
     "company": "Tech Company",
     "time": "Just now",
     "tags": [
