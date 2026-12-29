@@ -1,6 +1,40 @@
 [
   {
-    "title": "Storetasker: Senior Shopify Developer (Remote + Flexible)",
+    "title": "Clover Health: Senior Software Developer, Agentic AI - Canada",
+    "company": "Tech Company",
+    "time": "Just now",
+    "tags": [
+      {
+        "label": "Remote",
+        "type": "orange"
+      },
+      {
+        "label": "Full-time",
+        "type": "green"
+      }
+    ],
+    "source": "WeWorkRemotely",
+    "matchScore": 1
+  },
+  {
+    "title": "Maven Clinic: Staff Software Engineer, AI/ML",
+    "company": "Tech Company",
+    "time": "Just now",
+    "tags": [
+      {
+        "label": "Remote",
+        "type": "orange"
+      },
+      {
+        "label": "Full-time",
+        "type": "green"
+      }
+    ],
+    "source": "WeWorkRemotely",
+    "matchScore": 1
+  },
+  {
+    "title": "LiveKit: Staff Developer Advocate – Content",
     "company": "Tech Company",
     "time": "Just now",
     "tags": [
@@ -17,7 +51,7 @@
     "matchScore": 0
   },
   {
-    "title": "Bybit: Principal Security Operation Engineer",
+    "title": "BeyondTrust: Staff Software Development Engineer - Windows Endpoint",
     "company": "Tech Company",
     "time": "Just now",
     "tags": [
@@ -34,41 +68,7 @@
     "matchScore": 0
   },
   {
-    "title": "Bybit: Payment BD Lead",
-    "company": "Tech Company",
-    "time": "Just now",
-    "tags": [
-      {
-        "label": "Remote",
-        "type": "orange"
-      },
-      {
-        "label": "Full-time",
-        "type": "green"
-      }
-    ],
-    "source": "WeWorkRemotely",
-    "matchScore": 0
-  },
-  {
-    "title": "Galileo: Manager, Licensing and Credentialing",
-    "company": "Tech Company",
-    "time": "Just now",
-    "tags": [
-      {
-        "label": "Remote",
-        "type": "orange"
-      },
-      {
-        "label": "Full-time",
-        "type": "green"
-      }
-    ],
-    "source": "WeWorkRemotely",
-    "matchScore": 0
-  },
-  {
-    "title": "Maven Clinic: Senior Software Engineer, Backend Engineering",
+    "title": "Clover Health: Senior Software Developer - Canada",
     "company": "Tech Company",
     "time": "Just now",
     "tags": [
