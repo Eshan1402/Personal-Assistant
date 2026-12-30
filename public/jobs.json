@@ -1,6 +1,23 @@
 [
   {
-    "title": "Maven Clinic: Staff Software Engineer, Identity Platform",
+    "title": "Clover Health: Senior Software Engineer, Agentic AI",
+    "company": "Tech Company",
+    "time": "Just now",
+    "tags": [
+      {
+        "label": "Remote",
+        "type": "orange"
+      },
+      {
+        "label": "Full-time",
+        "type": "green"
+      }
+    ],
+    "source": "WeWorkRemotely",
+    "matchScore": 1
+  },
+  {
+    "title": "Coinbase: Manager, SEC Reporting",
     "company": "Tech Company",
     "time": "Just now",
     "tags": [
@@ -17,7 +34,7 @@
     "matchScore": 0
   },
   {
-    "title": "Maven Clinic: Staff Software Engineer, Backend Engineering",
+    "title": "Mercury: Senior Data Scientist - Growth",
     "company": "Tech Company",
     "time": "Just now",
     "tags": [
@@ -34,7 +51,7 @@
     "matchScore": 0
   },
   {
-    "title": "Reddit: Engineering Manager, Brand Safety & Verification",
+    "title": "Databricks: Solutions Architect - Digital Native Business (DNB)",
     "company": "Tech Company",
     "time": "Just now",
     "tags": [
@@ -51,24 +68,7 @@
     "matchScore": 0
   },
   {
-    "title": "OKX: General Manager, Southeast Asia",
-    "company": "Tech Company",
-    "time": "Just now",
-    "tags": [
-      {
-        "label": "Remote",
-        "type": "orange"
-      },
-      {
-        "label": "Full-time",
-        "type": "green"
-      }
-    ],
-    "source": "WeWorkRemotely",
-    "matchScore": 0
-  },
-  {
-    "title": "Clover Health: Senior Software Engineer",
+    "title": "Databricks: Solutions Architect - Consumer Packaged Goods (CPG)",
     "company": "Tech Company",
     "time": "Just now",
     "tags": [
